@@ -1,0 +1,7 @@
+kagglehub
+pandas
+scikit-learn
+matplotlib
+joblib
+ipython
+jupyterlab
